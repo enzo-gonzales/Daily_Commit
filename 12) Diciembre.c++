@@ -1,3 +1,3 @@
-25 viernes: 
+25 viernes: 1
 24 jueves:    12345
 23 miercoles: 12345
